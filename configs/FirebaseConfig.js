@@ -6,13 +6,13 @@ import ReactNativeAsyncStorage from '@react-native-async-storage/async-storage';
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDsrxxm54W0j-2hqay08ZTzldILTxVXChA",
-  authDomain: "ai-travel-palnner-1975c.firebaseapp.com",
-  projectId: "ai-travel-palnner-1975c",
-  storageBucket: "ai-travel-palnner-1975c.appspot.com",
-  messagingSenderId: "427170387081",
-  appId: "1:427170387081:web:5bf9d6efc9aeb1e4ad2258",
-  measurementId: "G-CV4L56LFN2"
+  apiKey: "add the key ",
+  authDomain: "add ur keys",
+  projectId: "add ur keys",
+  storageBucket: "add ur keys",
+  messagingSenderId: "add ur keys",
+  appId: "add ur keys",
+  measurementId: "add ur keys"
 };
 
 // Initialize Firebase
